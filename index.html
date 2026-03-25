@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baycrest Consultants — Turn Compensation Into an Asset</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['IBM Plex Sans', 'sans-serif'] },
+          colors: {
+            navy: '#0F172A',
+            slate: { 600: '#334155', 400: '#94A3B8' },
+            cta: '#0369A1',
+            'cta-hover': '#025985',
+            surface: '#F8FAFC',
+            ink: '#020617',
+            green: { accent: '#059669' },
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .placeholder-data::after { content: ' *'; color: #DC2626; font-size: 0.75rem; vertical-align: super; }
+  </style>
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="fixed top-4 left-4 right-4 z-50 bg-white/90 backdrop-blur-md border border-gray-200 rounded-2xl shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold text-navy tracking-tight">Baycrest Consultants</a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#solutions" class="hover:text-navy transition-colors cursor-pointer">Solutions</a>
+        <a href="how-it-works.html" class="hover:text-navy transition-colors cursor-pointer">How It Works</a>
+        <a href="#results" class="hover:text-navy transition-colors cursor-pointer">Results</a>
+        <a href="#resources" class="hover:text-navy transition-colors cursor-pointer">Resources</a>
+        <a href="#contact" class="bg-cta text-white px-5 py-2.5 rounded-lg hover:bg-cta-hover transition-colors cursor-pointer">Schedule a Consultation</a>
+      </div>
+      <button class="md:hidden text-navy" id="mobile-menu-btn">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="hidden md:hidden px-6 pb-4 space-y-3" id="mobile-menu">
+      <a href="#solutions" class="block text-sm text-slate-600 hover:text-navy">Solutions</a>
+      <a href="how-it-works.html" class="block text-sm text-slate-600 hover:text-navy">How It Works</a>
+      <a href="#results" class="block text-sm text-slate-600 hover:text-navy">Results</a>
+      <a href="#resources" class="block text-sm text-slate-600 hover:text-navy">Resources</a>
+      <a href="#contact" class="block bg-cta text-white text-sm text-center px-5 py-2.5 rounded-lg">Schedule a Consultation</a>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="pt-32 pb-20 px-6 bg-gradient-to-b from-surface to-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-navy leading-tight mb-6">
+        Non-profits lose millions to a tax most don't know is optional.
+      </h1>
+      <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-10 leading-relaxed">
+        The IRS charges a 21% excise tax on compensation over $1M at non-profit organizations.
+        We eliminate it &mdash; and turn the same dollars into tax-free retirement income for your employees.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#solutions" class="bg-cta text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-cta-hover transition-colors cursor-pointer">
+          See How It Works &rarr;
+        </a>
+        <a href="#contact" class="border-2 border-navy text-navy px-8 py-4 rounded-lg text-lg font-semibold hover:bg-navy hover:text-white transition-colors cursor-pointer">
+          Schedule a Consultation
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST BAR ============ -->
+  <section class="py-8 bg-white border-y border-gray-100">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="flex flex-wrap items-center justify-center gap-8 md:gap-16 opacity-50">
+        <!-- Placeholder carrier/partner logos -->
+        <div class="text-sm font-semibold text-gray-400 tracking-wider uppercase placeholder-data">Carrier Partner</div>
+        <div class="text-sm font-semibold text-gray-400 tracking-wider uppercase placeholder-data">Carrier Partner</div>
+        <div class="text-sm font-semibold text-gray-400 tracking-wider uppercase placeholder-data">Industry Association</div>
+        <div class="text-sm font-semibold text-gray-400 tracking-wider uppercase placeholder-data">Industry Association</div>
+      </div>
+      <p class="text-center text-xs text-gray-400 mt-4">Backed by A-rated carriers &bull; Exposed to $0 in employer risk</p>
+    </div>
+  </section>
+
+  <!-- ============ THE PROBLEM — METRIC CARDS ============ -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-navy text-center mb-4">The Problem Nobody Talks About</h2>
+      <p class="text-center text-slate-600 mb-14 max-w-2xl mx-auto">Section 4960 of the Internal Revenue Code imposes a 21% excise tax on non-profit organizations for any employee compensation exceeding $1 million.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-surface rounded-2xl p-8 text-center border border-gray-100">
+          <div class="text-5xl font-bold text-cta mb-2 placeholder-data">$4.2B</div>
+          <p class="text-slate-600">Excise tax paid by non-profits annually</p>
+        </div>
+        <div class="bg-surface rounded-2xl p-8 text-center border border-gray-100">
+          <div class="text-5xl font-bold text-cta mb-2">21%</div>
+          <p class="text-slate-600">Tax rate on compensation above $1M at non-profits</p>
+        </div>
+        <div class="bg-surface rounded-2xl p-8 text-center border border-gray-100">
+          <div class="text-5xl font-bold text-cta mb-2 placeholder-data">73%</div>
+          <p class="text-slate-600">Of hospital systems affected by Section 4960</p>
+        </div>
+      </div>
+      <p class="text-center text-xs text-gray-400 mt-6">* Simulated figures &mdash; replace with IRS/industry data</p>
+    </div>
+  </section>
+
+  <!-- ============ THE SOLUTION — 3 STEPS ============ -->
+  <section class="py-20 px-6 bg-surface" id="how-it-works-preview">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-navy text-center mb-4">How the Endless Money Loop Works</h2>
+      <p class="text-center text-slate-600 mb-14 max-w-2xl mx-auto">It's not a product. It's a strategy that uses existing tax and financial rules to make the same dollars work twice.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Step 1 -->
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+          <div class="w-12 h-12 bg-cta/10 rounded-xl flex items-center justify-center mb-6">
+            <span class="text-cta font-bold text-xl">1</span>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-3">Restructure</h3>
+          <p class="text-slate-600 leading-relaxed">
+            A portion of compensation is re-characterized as an employer loan funding a permanent life insurance policy.
+            Employer excise tax drops &mdash; or disappears entirely.
+          </p>
+        </div>
+        <!-- Step 2 -->
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+          <div class="w-12 h-12 bg-green-accent/10 rounded-xl flex items-center justify-center mb-6">
+            <span class="text-green-accent font-bold text-xl">2</span>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-3">Benefit</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Employees access tax-free policy loans in as little as 90 days (up to 60% of contributions) &mdash; plus tax-free retirement distributions and a tax-free death benefit.
+          </p>
+        </div>
+        <!-- Step 3 -->
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+          <div class="w-12 h-12 bg-navy/10 rounded-xl flex items-center justify-center mb-6">
+            <span class="text-navy font-bold text-xl">3</span>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-3">Recover</h3>
+          <p class="text-slate-600 leading-relaxed">
+            A third-party entity repays 100% of the employer's outlay within 15 years.
+            Net cost to the organization: <strong>$0</strong>.
+          </p>
+        </div>
+      </div>
+      <div class="text-center mt-12">
+        <a href="how-it-works.html" class="text-cta font-semibold hover:underline cursor-pointer">Learn the full strategy &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHO IT'S FOR — VERTICAL CARDS ============ -->
+  <section class="py-20 px-6 bg-white" id="solutions">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-navy text-center mb-4">Built for Mission-Driven Organizations</h2>
+      <p class="text-center text-slate-600 mb-14 max-w-2xl mx-auto">Every dollar you save on excise tax is a dollar that goes back to your mission.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Health Systems -->
+        <a href="health-systems.html" class="group bg-surface rounded-2xl p-8 border border-gray-100 hover:border-cta hover:shadow-lg transition-all cursor-pointer">
+          <div class="w-12 h-12 bg-cta/10 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-cta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-3 group-hover:text-cta transition-colors">Health Systems</h3>
+          <p class="text-slate-600 leading-relaxed mb-4">
+            Reduce excise tax on physician compensation. Improve retention with a 5-year golden handcuff.
+            Optimize PSLF for your medical staff.
+          </p>
+          <span class="text-cta font-semibold text-sm">Learn more &rarr;</span>
+        </a>
+        <!-- Athletic Departments -->
+        <a href="athletic-departments.html" class="group bg-surface rounded-2xl p-8 border border-gray-100 hover:border-cta hover:shadow-lg transition-all cursor-pointer">
+          <div class="w-12 h-12 bg-cta/10 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-cta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-3 group-hover:text-cta transition-colors">Athletic Departments</h3>
+          <p class="text-slate-600 leading-relaxed mb-4">
+            Save $2M+ on coaching contracts. Eliminate excise tax on $5&ndash;7M salaries.
+            Recover buyout costs when coaches leave.
+          </p>
+          <span class="text-cta font-semibold text-sm">Learn more &rarr;</span>
+        </a>
+        <!-- Golf & Private Clubs -->
+        <a href="golf-clubs.html" class="group bg-surface rounded-2xl p-8 border border-gray-100 hover:border-cta hover:shadow-lg transition-all cursor-pointer">
+          <div class="w-12 h-12 bg-cta/10 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-cta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-3 group-hover:text-cta transition-colors">Golf &amp; Private Clubs</h3>
+          <p class="text-slate-600 leading-relaxed mb-4">
+            Fund capital improvements without member assessments.
+            Build long-term financial reserves from existing compensation.
+          </p>
+          <span class="text-cta font-semibold text-sm">Learn more &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULTS — CASE STUDIES ============ -->
+  <section class="py-20 px-6 bg-surface" id="results">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-navy text-center mb-4">What This Looks Like in Practice</h2>
+      <p class="text-center text-slate-600 mb-14 max-w-2xl mx-auto">Real outcomes from the Endless Money Loop strategy.</p>
+
+      <!-- Case Study 1 -->
+      <div class="bg-white rounded-2xl p-8 md:p-12 border border-gray-100 shadow-sm mb-8">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="bg-cta/10 text-cta text-xs font-bold px-3 py-1 rounded-full">HEALTH SYSTEM</span>
+          <span class="text-xs text-gray-400 placeholder-data">Simulated case study</span>
+        </div>
+        <h3 class="text-2xl font-bold text-navy mb-6">Regional Health System &mdash; Midwest</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+          <div>
+            <p class="text-sm text-slate-400 mb-1">Annual excise tax</p>
+            <p class="text-sm text-gray-400 line-through">$1.8M</p>
+            <p class="text-2xl font-bold text-green-accent">$0</p>
+          </div>
+          <div>
+            <p class="text-sm text-slate-400 mb-1">Physician retention (5-yr)</p>
+            <p class="text-sm text-gray-400 line-through">62%</p>
+            <p class="text-2xl font-bold text-green-accent">94%</p>
+          </div>
+          <div>
+            <p class="text-sm text-slate-400 mb-1">Tax-free income created</p>
+            <p class="text-2xl font-bold text-cta">$2.4M/yr</p>
+          </div>
+          <div>
+            <p class="text-sm text-slate-400 mb-1">Net cost to employer</p>
+            <p class="text-2xl font-bold text-green-accent">$0</p>
+          </div>
+        </div>
+        <blockquote class="border-l-4 border-cta pl-6 text-slate-600 italic">
+          "We didn't believe compensation restructuring could eliminate our entire excise tax liability.
+          Baycrest walked us through it line by line &mdash; the math checked out, and so did the legal review."
+        </blockquote>
+        <p class="mt-3 text-sm text-slate-400 placeholder-data">&mdash; James Harrington, CFO, [Health System Name]</p>
+      </div>
+
+      <!-- Case Study 2 -->
+      <div class="bg-white rounded-2xl p-8 md:p-12 border border-gray-100 shadow-sm">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="bg-cta/10 text-cta text-xs font-bold px-3 py-1 rounded-full">ATHLETIC DEPARTMENT</span>
+          <span class="text-xs text-gray-400 placeholder-data">Simulated case study</span>
+        </div>
+        <h3 class="text-2xl font-bold text-navy mb-6">Division I University &mdash; Southeast</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+          <div>
+            <p class="text-sm text-slate-400 mb-1">Head coach compensation</p>
+            <p class="text-2xl font-bold text-navy">$5.8M</p>
+          </div>
+          <div>
+            <p class="text-sm text-slate-400 mb-1">Annual excise tax eliminated</p>
+            <p class="text-2xl font-bold text-green-accent">$1.008M</p>
+          </div>
+          <div>
+            <p class="text-sm text-slate-400 mb-1">Coaching staff savings</p>
+            <p class="text-2xl font-bold text-cta">$2M+</p>
+          </div>
+          <div>
+            <p class="text-sm text-slate-400 mb-1">Buyout cost recovered</p>
+            <p class="text-2xl font-bold text-green-accent">100%</p>
+          </div>
+        </div>
+        <blockquote class="border-l-4 border-cta pl-6 text-slate-600 italic">
+          "Our athletic director couldn't believe we were paying excise tax on coaching salaries that could be restructured.
+          Baycrest showed us a path to zero."
+        </blockquote>
+        <p class="mt-3 text-sm text-slate-400 placeholder-data">&mdash; Athletic Director, [University Name]</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-navy text-center mb-14">What Our Clients Say</h2>
+      <div class="space-y-8">
+        <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+          <p class="text-lg text-slate-600 italic mb-4">"We really appreciated how Baycrest explained how tax implications are always taken into consideration as we plan for the future."</p>
+          <p class="font-semibold text-navy">Jim H. <span class="text-slate-400 font-normal placeholder-data">&mdash; CEO, [Organization]</span></p>
+        </div>
+        <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+          <p class="text-lg text-slate-600 italic mb-4">"The tax-free access to money and the easy navigation of the whole process made this a no-brainer for our physicians."</p>
+          <p class="font-semibold text-navy">Dr. Cheryl H. <span class="text-slate-400 font-normal placeholder-data">&mdash; [Title], [Health System]</span></p>
+        </div>
+        <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+          <p class="text-lg text-slate-600 italic mb-4">"The real-time financial information and budget visibility gave our board the confidence to move forward."</p>
+          <p class="font-semibold text-navy">Pat M. <span class="text-slate-400 font-normal placeholder-data">&mdash; [Title], [Golf Club]</span></p>
+        </div>
+      </div>
+      <p class="text-center text-xs text-gray-400 mt-8">* Full names, titles, and organizations pending client approval</p>
+    </div>
+  </section>
+
+  <!-- ============ CALCULATOR PREVIEW ============ -->
+  <section class="py-20 px-6 bg-navy text-white">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">See Your Potential Savings</h2>
+      <p class="text-blue-200 mb-10">Estimate how much your organization could save by restructuring compensation with the Endless Money Loop.</p>
+      <div class="bg-white/10 rounded-2xl p-8 md:p-12 backdrop-blur-sm border border-white/20">
+        <div class="grid sm:grid-cols-2 gap-6 mb-8 text-left">
+          <div>
+            <label class="block text-sm text-blue-200 mb-2">Organization type</label>
+            <select class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-white cursor-pointer">
+              <option>Health System</option>
+              <option>Athletic Department</option>
+              <option>Golf / Private Club</option>
+              <option>University</option>
+              <option>Charity / Non-Profit</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm text-blue-200 mb-2">Employees compensated over $1M</label>
+            <input type="number" placeholder="e.g., 12" class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-blue-300">
+          </div>
+          <div>
+            <label class="block text-sm text-blue-200 mb-2">Average compensation</label>
+            <input type="text" placeholder="e.g., $1,500,000" class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-blue-300">
+          </div>
+          <div>
+            <label class="block text-sm text-blue-200 mb-2">State</label>
+            <input type="text" placeholder="e.g., Illinois" class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-white placeholder-blue-300">
+          </div>
+        </div>
+        <button class="bg-cta text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-cta-hover transition-colors cursor-pointer w-full sm:w-auto">
+          Calculate Savings &rarr;
+        </button>
+        <p class="text-xs text-blue-300 mt-6">This calculator provides estimates only. Actual savings depend on individual circumstances and require a formal consultation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESOURCES PREVIEW ============ -->
+  <section class="py-20 px-6 bg-white" id="resources">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-navy text-center mb-4">Understand the Strategy</h2>
+      <p class="text-center text-slate-600 mb-14 max-w-2xl mx-auto">Educational resources for decision-makers who need to understand the mechanics before they move forward.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+          <div class="text-xs font-bold text-cta uppercase tracking-wider mb-4">Webinar</div>
+          <h3 class="text-lg font-bold text-navy mb-3">What Is The Endless Money Loop?</h3>
+          <p class="text-slate-600 text-sm mb-6">A concise overview of how EML restructures compensation to eliminate excise tax and create employee benefits.</p>
+          <a href="https://www.youtube.com/watch?v=osU74hOl_dw" target="_blank" class="text-cta font-semibold text-sm hover:underline cursor-pointer">Watch on demand &rarr;</a>
+        </div>
+        <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+          <div class="text-xs font-bold text-cta uppercase tracking-wider mb-4">White Paper</div>
+          <h3 class="text-lg font-bold text-navy mb-3 placeholder-data">The CFO's Guide to Section 4960</h3>
+          <p class="text-slate-600 text-sm mb-6">A detailed breakdown of excise tax exposure and how compensation restructuring eliminates it.</p>
+          <a href="#" class="text-cta font-semibold text-sm hover:underline cursor-pointer">Download PDF &rarr;</a>
+        </div>
+        <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+          <div class="text-xs font-bold text-cta uppercase tracking-wider mb-4">FAQ</div>
+          <h3 class="text-lg font-bold text-navy mb-3">Common Questions from Board Members</h3>
+          <p class="text-slate-600 text-sm mb-6">Plain-language answers to the questions your legal team, CFO, and board will ask before approving.</p>
+          <a href="#" class="text-cta font-semibold text-sm hover:underline cursor-pointer">Read answers &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="py-20 px-6 bg-surface" id="contact">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">Ready to see if your organization qualifies?</h2>
+      <p class="text-slate-600 text-lg mb-10">Most consultations take 30 minutes. We'll model your specific numbers live on the call.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#" class="bg-cta text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-cta-hover transition-colors cursor-pointer">
+          Schedule a Consultation &rarr;
+        </a>
+        <a href="tel:224-239-9333" class="border-2 border-navy text-navy px-8 py-4 rounded-lg text-lg font-semibold hover:bg-navy hover:text-white transition-colors cursor-pointer">
+          Call 224-239-9333
+        </a>
+      </div>
+      <p class="text-sm text-slate-400 mt-6">Or email <a href="mailto:info@baycrestconsultants.com" class="text-cta hover:underline">info@baycrestconsultants.com</a></p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="py-12 px-6 bg-navy text-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <h4 class="font-bold text-lg mb-4">Baycrest Consultants</h4>
+          <p class="text-blue-200 text-sm leading-relaxed">Helping mission-driven organizations and heroic donors turn generosity into legacy.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 text-blue-200">Solutions</h4>
+          <ul class="space-y-2 text-sm text-blue-300">
+            <li><a href="health-systems.html" class="hover:text-white transition-colors cursor-pointer">Health Systems</a></li>
+            <li><a href="athletic-departments.html" class="hover:text-white transition-colors cursor-pointer">Athletic Departments</a></li>
+            <li><a href="golf-clubs.html" class="hover:text-white transition-colors cursor-pointer">Golf &amp; Private Clubs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 text-blue-200">Resources</h4>
+          <ul class="space-y-2 text-sm text-blue-300">
+            <li><a href="how-it-works.html" class="hover:text-white transition-colors cursor-pointer">How It Works</a></li>
+            <li><a href="#" class="hover:text-white transition-colors cursor-pointer">Webinars</a></li>
+            <li><a href="#" class="hover:text-white transition-colors cursor-pointer">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4 text-blue-200">Contact</h4>
+          <ul class="space-y-2 text-sm text-blue-300">
+            <li>224-239-9333</li>
+            <li>info@baycrestconsultants.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 text-center text-xs text-blue-300">
+        &copy; 2026 Baycrest Consultants. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

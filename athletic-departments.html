@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Athletic Departments — Baycrest Consultants</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['IBM Plex Sans', 'sans-serif'] },
+          colors: {
+            navy: '#0F172A', slate: { 600: '#334155', 400: '#94A3B8' },
+            cta: '#0369A1', 'cta-hover': '#025985', surface: '#F8FAFC',
+            ink: '#020617', green: { accent: '#059669' },
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .placeholder-data::after { content: ' *'; color: #DC2626; font-size: 0.75rem; vertical-align: super; }
+  </style>
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-4 left-4 right-4 z-50 bg-white/90 backdrop-blur-md border border-gray-200 rounded-2xl shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold text-navy tracking-tight">Baycrest Consultants</a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="index.html#solutions" class="hover:text-navy transition-colors cursor-pointer">Solutions</a>
+        <a href="how-it-works.html" class="hover:text-navy transition-colors cursor-pointer">How It Works</a>
+        <a href="index.html#results" class="hover:text-navy transition-colors cursor-pointer">Results</a>
+        <a href="index.html#resources" class="hover:text-navy transition-colors cursor-pointer">Resources</a>
+        <a href="index.html#contact" class="bg-cta text-white px-5 py-2.5 rounded-lg hover:bg-cta-hover transition-colors cursor-pointer">Schedule a Consultation</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="pt-32 pb-20 px-6 bg-gradient-to-b from-surface to-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="flex items-center gap-3 mb-6">
+        <a href="index.html" class="text-sm text-slate-400 hover:text-cta cursor-pointer">&larr; All Solutions</a>
+        <span class="text-slate-300">/</span>
+        <span class="text-sm text-cta font-medium">Athletic Departments</span>
+      </div>
+      <h1 class="text-4xl md:text-5xl font-bold text-navy leading-tight mb-6">
+        Save $2M on coach salaries. Reduce excise tax to zero.
+      </h1>
+      <p class="text-lg text-slate-600 max-w-3xl leading-relaxed mb-10">
+        Your head coach earns $5&ndash;7M. The IRS takes 21% on everything over $1M. That's $840K&ndash;$1.26M in excise tax
+        every year &mdash; on a single employee. The Endless Money Loop makes that number zero, recovers buyout costs,
+        and turns coaching compensation into a strategic asset.
+      </p>
+      <a href="index.html#contact" class="inline-block bg-cta text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-cta-hover transition-colors cursor-pointer">
+        Schedule an Athletic Department Consultation &rarr;
+      </a>
+    </div>
+  </section>
+
+  <!-- PAIN POINTS -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-navy mb-12">The Problems You're Facing</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+          <h3 class="text-xl font-bold text-navy mb-3">Excise Tax on Multi-Million Dollar Coaching Contracts</h3>
+          <p class="text-slate-600 leading-relaxed">
+            A head football coach at $5M costs your university an additional $840K in excise tax. At $7M, it's $1.26M.
+            Across an entire coaching staff with multiple seven-figure contracts, the exposure is staggering.
+          </p>
+        </div>
+        <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+          <h3 class="text-xl font-bold text-navy mb-3">Buyout Costs Are Sunk</h3>
+          <p class="text-slate-600 leading-relaxed">
+            When a coach leaves or is fired, the buyout is a pure loss. There's no recovery mechanism.
+            The EML Buyout Recovery Plan changes that equation by creating a structured path to recoup those costs.
+          </p>
+        </div>
+        <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+          <h3 class="text-xl font-bold text-navy mb-3">Compensation Is an Expense, Not an Investment</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Every dollar paid in coaching salary is gone the moment it leaves your account.
+            What if that same dollar could benefit the coach, eliminate your tax, and return to the university?
+          </p>
+        </div>
+        <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+          <h3 class="text-xl font-bold text-navy mb-3">Competing for Top Coaching Talent</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Every program is bidding for the same coaches. The EML gives you an advantage: offer the same headline salary
+            but deliver significantly more take-home value through tax-free benefits.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SALARY SCENARIOS -->
+  <section class="py-20 px-6 bg-surface">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-navy mb-4">EML Salary Scenarios</h2>
+      <p class="text-slate-600 mb-12">Real numbers on what the Endless Money Loop does to coaching compensation at different levels.</p>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Scenario 1 -->
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+          <h3 class="font-bold text-navy text-lg mb-6">Head Coach: $5M vs $5.8M Restructured</h3>
+          <div class="space-y-4">
+            <div class="flex justify-between items-center py-3 border-b border-gray-100">
+              <span class="text-slate-600">Traditional excise tax (on $4M over threshold)</span>
+              <span class="font-bold text-red-500">$840,000/yr</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-gray-100">
+              <span class="text-slate-600">EML-restructured excise tax</span>
+              <span class="font-bold text-green-accent">$0</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-gray-100">
+              <span class="text-slate-600">Coach tax-free income created</span>
+              <span class="font-bold text-cta placeholder-data">$480,000/yr</span>
+            </div>
+            <div class="flex justify-between items-center py-3">
+              <span class="text-slate-600">University net cost after recovery</span>
+              <span class="font-bold text-green-accent text-xl">$0</span>
+            </div>
+          </div>
+        </div>
+        <!-- Scenario 2 -->
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 shadow-sm">
+          <h3 class="font-bold text-navy text-lg mb-6">Head Coach: $5M vs $7M Restructured</h3>
+          <div class="space-y-4">
+            <div class="flex justify-between items-center py-3 border-b border-gray-100">
+              <span class="text-slate-600">Traditional excise tax (on $6M over threshold)</span>
+              <span class="font-bold text-red-500">$1,260,000/yr</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-gray-100">
+              <span class="text-slate-600">EML-restructured excise tax</span>
+              <span class="font-bold text-green-accent">$0</span>
+            </div>
+            <div class="flex justify-between items-center py-3 border-b border-gray-100">
+              <span class="text-slate-600">Coach tax-free income created</span>
+              <span class="font-bold text-cta placeholder-data">$720,000/yr</span>
+            </div>
+            <div class="flex justify-between items-center py-3">
+              <span class="text-slate-600">University net cost after recovery</span>
+              <span class="font-bold text-green-accent text-xl">$0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="text-xs text-gray-400 mt-6 text-center">* Simulated figures based on video scenarios. Actual results depend on individual circumstances.</p>
+    </div>
+  </section>
+
+  <!-- BUYOUT RECOVERY -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-navy mb-4">The Buyout Recovery Plan</h2>
+      <p class="text-slate-600 mb-8 leading-relaxed">
+        When a coach is bought out, that money is traditionally a complete loss. The EML Buyout Recovery Plan
+        changes the equation: because the compensation was restructured through life insurance policies,
+        there's a built-in recovery mechanism. The third-party entity repays the university's loaned amount,
+        turning what would have been a sunk cost into a recoverable asset.
+      </p>
+      <div class="bg-surface rounded-2xl p-8 border border-gray-100">
+        <div class="grid sm:grid-cols-3 gap-6 text-center">
+          <div>
+            <p class="text-sm text-slate-400 mb-1">Traditional buyout recovery</p>
+            <p class="text-3xl font-bold text-red-500">$0</p>
+          </div>
+          <div>
+            <p class="text-sm text-slate-400 mb-1">EML buyout recovery</p>
+            <p class="text-3xl font-bold text-green-accent">100%</p>
+          </div>
+          <div>
+            <p class="text-sm text-slate-400 mb-1">Recovery timeline</p>
+            <p class="text-3xl font-bold text-navy">15 years</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO RESOURCES -->
+  <section class="py-20 px-6 bg-surface">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-navy mb-12">Athletic Department Resources</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="rounded-2xl overflow-hidden border border-gray-100 bg-white">
+          <div class="aspect-video bg-gray-100">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/-sJp6Ix0oIk" title="Reduce Excise Tax to Zero" frameborder="0" allowfullscreen></iframe>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-navy mb-2">How an Athletic Department Can Reduce Excise Tax Down to Zero</h3>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-gray-100 bg-white">
+          <div class="aspect-video bg-gray-100">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/CSMBz2IR3bc" title="Save $2M on Coach Salaries" frameborder="0" allowfullscreen></iframe>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-navy mb-2">Save $2M on Coach Salaries: The EML Strategy</h3>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-gray-100 bg-white">
+          <div class="aspect-video bg-gray-100">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/M8nDrZLwVgU" title="Buyout Recovery Plan" frameborder="0" allowfullscreen></iframe>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-navy mb-2">Athletic Department Buyout Recovery Plan</h3>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-gray-100 bg-white">
+          <div class="aspect-video bg-gray-100">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/yzo0LtaqG3E" title="$5M vs $7M Scenario" frameborder="0" allowfullscreen></iframe>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-navy mb-2">EML Scenario: Coaches Salary $5M vs $7M</h3>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-gray-100 bg-white">
+          <div class="aspect-video bg-gray-100">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/5LNU3PffBCM" title="$5M vs $5.8M Scenario" frameborder="0" allowfullscreen></iframe>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-navy mb-2">EML Coaching Salary: $5M vs $5.8M</h3>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-gray-100 bg-white">
+          <div class="aspect-video bg-gray-100">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/beiCYPxEfc0" title="Compensation into an Asset" frameborder="0" allowfullscreen></iframe>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-navy mb-2">What If an Athletic Department Could Change Compensation Into an Asset?</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-navy mb-4">Ready for results? Let's talk.</h2>
+      <p class="text-slate-600 text-lg mb-10">We'll model your specific coaching compensation numbers live on the call.</p>
+      <a href="index.html#contact" class="inline-block bg-cta text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-cta-hover transition-colors cursor-pointer">
+        Schedule an Athletic Department Consultation &rarr;
+      </a>
+    </div>
+  </section>
+
+  <footer class="py-12 px-6 bg-navy text-white">
+    <div class="max-w-6xl mx-auto text-center text-sm text-blue-300">
+      &copy; 2026 Baycrest Consultants. All rights reserved. &bull; 224-239-9333 &bull; info@baycrestconsultants.com
+    </div>
+  </footer>
+
+</body>
+</html>
